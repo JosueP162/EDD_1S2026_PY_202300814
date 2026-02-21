@@ -1,0 +1,87 @@
+digraph ListaDoble {
+    rankdir=LR;
+    node [shape=record style=filled];
+    edge [penwidth=2];
+
+    head [label="HEAD" shape=box style=filled fillcolor=gray];
+    tail [label="TAIL" shape=box style=filled fillcolor=gray];
+
+    node0 [label="{{Código|MED001}|{Nombre|Tylenol}|{Laboratorio|LabFarma}|{Cantidad|5000}|{Precio|Q2.50}|{Vencimiento|2026-12-31}|{Nivel Mín|500}}" fillcolor="lightgreen"];
+    node1 [label="{{Código|MED002}|{Nombre|Amoxil}|{Laboratorio|MediPharma}|{Cantidad|3000}|{Precio|Q12.50}|{Vencimiento|2026-08-15}|{Nivel Mín|300}}" fillcolor="lightgreen"];
+    node2 [label="{{Código|MED003}|{Nombre|Advil}|{Laboratorio|GenericLab}|{Cantidad|4500}|{Precio|Q4.20}|{Vencimiento|2026-10-20}|{Nivel Mín|450}}" fillcolor="lightgreen"];
+    node3 [label="{{Código|MED004}|{Nombre|Prilosec}|{Laboratorio|LabFarma}|{Cantidad|3500}|{Precio|Q5.75}|{Vencimiento|2026-09-30}|{Nivel Mín|400}}" fillcolor="lightgreen"];
+    node4 [label="{{Código|MED005}|{Nombre|Glucophage}|{Laboratorio|BioFarma}|{Cantidad|6000}|{Precio|Q3.90}|{Vencimiento|2026-11-15}|{Nivel Mín|600}}" fillcolor="lightgreen"];
+    node5 [label="{{Código|MED006}|{Nombre|Zantac}|{Laboratorio|GenericLab}|{Cantidad|2800}|{Precio|Q6.30}|{Vencimiento|2026-07-20}|{Nivel Mín|350}}" fillcolor="lightgreen"];
+    node6 [label="{{Código|MED007}|{Nombre|Cozaar}|{Laboratorio|CardioMed}|{Cantidad|4000}|{Precio|Q8.20}|{Vencimiento|2027-01-10}|{Nivel Mín|450}}" fillcolor="lightgreen"];
+    node7 [label="{{Código|MED008}|{Nombre|Lipitor}|{Laboratorio|CardioMed}|{Cantidad|2500}|{Precio|Q15.80}|{Vencimiento|2026-10-05}|{Nivel Mín|300}}" fillcolor="lightgreen"];
+    node8 [label="{{Código|MED009}|{Nombre|Voltaren}|{Laboratorio|GenericLab}|{Cantidad|5500}|{Precio|Q3.75}|{Vencimiento|2026-08-25}|{Nivel Mín|500}}" fillcolor="lightgreen"];
+    node9 [label="{{Código|MED010}|{Nombre|Cipro}|{Laboratorio|AntibioLab}|{Cantidad|1800}|{Precio|Q18.50}|{Vencimiento|2026-12-20}|{Nivel Mín|250}}" fillcolor="lightgreen"];
+    node10 [label="{{Código|MED011}|{Nombre|Zithromax}|{Laboratorio|AntibioLab}|{Cantidad|1500}|{Precio|Q22.00}|{Vencimiento|2026-11-30}|{Nivel Mín|200}}" fillcolor="lightgreen"];
+    node11 [label="{{Código|MED012}|{Nombre|Capoten}|{Laboratorio|CardioMed}|{Cantidad|3200}|{Precio|Q4.10}|{Vencimiento|2027-02-15}|{Nivel Mín|400}}" fillcolor="lightgreen"];
+    node12 [label="{{Código|MED013}|{Nombre|Humulina N}|{Laboratorio|DiabetPharma}|{Cantidad|800}|{Precio|Q125.00}|{Vencimiento|2026-06-30}|{Nivel Mín|100}}" fillcolor="lightgreen"];
+    node13 [label="{{Código|MED014}|{Nombre|Humulina R}|{Laboratorio|DiabetPharma}|{Cantidad|750}|{Precio|Q135.00}|{Vencimiento|2026-06-30}|{Nivel Mín|100}}" fillcolor="lightgreen"];
+    node14 [label="{{Código|MED015}|{Nombre|Proventil}|{Laboratorio|RespiraLab}|{Cantidad|1200}|{Precio|Q45.50}|{Vencimiento|2026-10-15}|{Nivel Mín|150}}" fillcolor="lightgreen"];
+    node15 [label="{{Código|MED016}|{Nombre|Zocor}|{Laboratorio|LabFarma}|{Cantidad|3800}|{Precio|Q12.30}|{Vencimiento|2026-12-10}|{Nivel Mín|400}}" fillcolor="lightgreen"];
+    node16 [label="{{Código|MED017}|{Nombre|Vasotec}|{Laboratorio|BioFarma}|{Cantidad|4500}|{Precio|Q5.20}|{Vencimiento|2027-01-05}|{Nivel Mín|500}}" fillcolor="lightgreen"];
+    node17 [label="{{Código|MED018}|{Nombre|Klonopin}|{Laboratorio|NeuroPharma}|{Cantidad|2000}|{Precio|Q8.90}|{Vencimiento|2026-09-10}|{Nivel Mín|250}}" fillcolor="lightgreen"];
+    node18 [label="{{Código|MED019}|{Nombre|Euthyrox}|{Laboratorio|EndocrinoLab}|{Cantidad|3500}|{Precio|Q6.75}|{Vencimiento|2026-11-20}|{Nivel Mín|400}}" fillcolor="lightgreen"];
+
+    // Conexiones HEAD
+    head -> node0 [color=blue];
+
+    // Conexiones bidireccionales entre nodos
+    node0 -> node1 [color=blue dir=forward];
+    node1 -> node0 [color=red dir=forward];
+    node1 -> node2 [color=blue dir=forward];
+    node2 -> node1 [color=red dir=forward];
+    node2 -> node3 [color=blue dir=forward];
+    node3 -> node2 [color=red dir=forward];
+    node3 -> node4 [color=blue dir=forward];
+    node4 -> node3 [color=red dir=forward];
+    node4 -> node5 [color=blue dir=forward];
+    node5 -> node4 [color=red dir=forward];
+    node5 -> node6 [color=blue dir=forward];
+    node6 -> node5 [color=red dir=forward];
+    node6 -> node7 [color=blue dir=forward];
+    node7 -> node6 [color=red dir=forward];
+    node7 -> node8 [color=blue dir=forward];
+    node8 -> node7 [color=red dir=forward];
+    node8 -> node9 [color=blue dir=forward];
+    node9 -> node8 [color=red dir=forward];
+    node9 -> node10 [color=blue dir=forward];
+    node10 -> node9 [color=red dir=forward];
+    node10 -> node11 [color=blue dir=forward];
+    node11 -> node10 [color=red dir=forward];
+    node11 -> node12 [color=blue dir=forward];
+    node12 -> node11 [color=red dir=forward];
+    node12 -> node13 [color=blue dir=forward];
+    node13 -> node12 [color=red dir=forward];
+    node13 -> node14 [color=blue dir=forward];
+    node14 -> node13 [color=red dir=forward];
+    node14 -> node15 [color=blue dir=forward];
+    node15 -> node14 [color=red dir=forward];
+    node15 -> node16 [color=blue dir=forward];
+    node16 -> node15 [color=red dir=forward];
+    node16 -> node17 [color=blue dir=forward];
+    node17 -> node16 [color=red dir=forward];
+    node17 -> node18 [color=blue dir=forward];
+    node18 -> node17 [color=red dir=forward];
+
+    // Conexión TAIL
+    tail -> node18 [color=blue dir=back];
+
+    // Leyenda
+    subgraph cluster_legend {
+        label="Leyenda";
+        style=filled;
+        color=lightgrey;
+        leg_green [label="Stock Normal" style=filled fillcolor=lightgreen shape=box];
+        leg_yellow [label="Próximo a Vencer" style=filled fillcolor=yellow shape=box];
+        leg_red [label="Stock Bajo" style=filled fillcolor=red shape=box];
+        leg_orange [label="Vencido" style=filled fillcolor=orange shape=box];
+    }
+
+    label="Lista Doblemente Enlazada - Inventario de Medicamentos\nTotal: 19 medicamentos";
+    fontsize=20;
+    fontname="Arial Bold";
+}

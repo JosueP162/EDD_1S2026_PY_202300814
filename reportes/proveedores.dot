@@ -1,0 +1,33 @@
+digraph Proveedores {
+    rankdir=TB;
+    node [shape=box];
+
+    // Lista circular de proveedores
+    subgraph cluster_proveedores {
+        label="Proveedores";
+        rankdir=LR;
+        prov_0 [label="asd\nNIT: 112233"];
+        prov_1 [label="SAS\nNIT: 1198755"];
+        prov_0 -> prov_1;
+        prov_1 -> prov_0;
+    }
+
+    // Entregas del proveedor 0
+    subgraph cluster_entregas_0 {
+        label="Entregas";
+        style=filled;
+        color=lightgrey;
+        ent_0_empty [label="Sin entregas" shape=note style=dashed];
+    }
+
+    prov_0 -> ent_0_empty [style=dashed];
+    // Entregas del proveedor 1
+    subgraph cluster_entregas_1 {
+        label="Entregas";
+        style=filled;
+        color=lightgrey;
+        ent_1_empty [label="Sin entregas" shape=note style=dashed];
+    }
+
+    prov_1 -> ent_1_empty [style=dashed];
+}

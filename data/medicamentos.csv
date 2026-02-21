@@ -1,0 +1,21 @@
+codigo,nombre,principio_activo,laboratorio,precio,cantidad,fecha_vencimiento,nivel_minimo
+MED001,Tylenol,Paracetamol,LabFarma,2.50,5000,2026-12-31,500
+MED002,Amoxil,Amoxicilina,MediPharma,12.50,3000,2026-10-20,300
+MED003,Advil,Ibuprofeno,GenericLab,4.20,450,2026-09-20,450
+MED004,Prilosec,Omeprazol,LabFarma,5.75,3500,2026-11-15,350
+MED005,Glucophage,Metformina,BioFarma,3.90,6000,2026-12-15,600
+MED006,Zantac,Ranitidina,MediPharma,6.30,2800,2026-08-30,400
+MED007,Cozaar,Losartán,CardioMed,8.20,4000,2027-01-10,450
+MED008,Lipitor,Atorvastatina,CardioMed,15.80,2500,2026-06-25,300
+MED009,Voltaren,Diclofenaco,GenericLab,3.75,5500,2026-11-20,500
+MED010,Cipro,Ciprofloxacina,AntiBioLab,18.50,1800,2026-12-20,250
+MED011,Zithromax,Azitromicina,AntiBioLab,22.00,1500,2027-02-15,200
+MED012,Capoten,Captopril,CardioMed,4.10,3200,2026-10-05,400
+MED013,Humulina N,Insulina NPH,DiabetPharma,125.00,800,2026-06-30,100
+MED014,Humulina R,Insulina Humana,DiabetPharma,135.00,750,2026-07-20,100
+MED015,Synthroid,Levotiroxina,EndocrineLab,2.80,4500,2027-01-25,500
+MED016,Norvasc,Amlodipino,CardioMed,6.50,3800,2026-09-15,400
+MED017,Plavix,Clopidogrel,CardioMed,28.00,1200,2026-11-30,150
+MED018,Neurontin,Gabapentina,NeuroLab,18.90,2200,2026-10-10,300
+MED019,Zoloft,Sertralina,PsychMed,24.50,1800,2026-08-25,250
+MED020,Prozac,Fluoxetina,PsychMed,22.80,1600,2026-12-05,200

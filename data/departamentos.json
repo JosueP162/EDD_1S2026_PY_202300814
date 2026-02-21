@@ -1,0 +1,34 @@
+{
+  "departamentos": [
+    {
+      "codigo": "CARDIO",
+      "nombre": "Cardiología",
+      "jefe": "Dr. Roberto Méndez",
+      "extension": "1001"
+    },
+    {
+      "codigo": "TRAUMA",
+      "nombre": "Traumatología",
+      "jefe": "Dra. María González",
+      "extension": "1002"
+    },
+    {
+      "codigo": "PEDIATRIA",
+      "nombre": "Pediatría",
+      "jefe": "Dr. Carlos Pérez",
+      "extension": "1003"
+    },
+    {
+      "codigo": "CIRUGIA",
+      "nombre": "Cirugía General",
+      "jefe": "Dr. Luis Hernández",
+      "extension": "1004"
+    },
+    {
+      "codigo": "URGENCIAS",
+      "nombre": "Urgencias",
+      "jefe": "Dra. Ana López",
+      "extension": "1005"
+    }
+  ]
+}

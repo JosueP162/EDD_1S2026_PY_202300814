@@ -1,0 +1,40 @@
+{
+  "usuarios": [
+    {
+      "codigo_depto": "admin",
+      "nombre_depto": "Administracion",
+      "password": "admin123",
+      "tipo": "admin"
+    },
+    {
+      "codigo_depto": "CARDIO",
+      "nombre_depto": "Cardiología",
+      "password": "cardio123",
+      "tipo": "departamental"
+    },
+    {
+      "codigo_depto": "TRAUMA",
+      "nombre_depto": "Traumatología",
+      "password": "trauma123",
+      "tipo": "departamental"
+    },
+    {
+      "codigo_depto": "PEDIATRIA",
+      "nombre_depto": "Pediatría",
+      "password": "pediatria123",
+      "tipo": "departamental"
+    },
+    {
+      "codigo_depto": "CIRUGIA",
+      "nombre_depto": "Cirugía General",
+      "password": "cirugia123",
+      "tipo": "departamental"
+    },
+    {
+      "codigo_depto": "URGENCIAS",
+      "nombre_depto": "Urgencias",
+      "password": "urgencias123",
+      "tipo": "departamental"
+    }
+  ]
+}

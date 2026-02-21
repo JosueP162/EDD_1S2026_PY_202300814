@@ -1,0 +1,125 @@
+digraph MatrizDispersa {
+    rankdir=TB;
+    node [shape=box];
+    splines=ortho;
+
+    raiz [label="MATRIZ" style=filled fillcolor=gray];
+
+    // Cabeceras de Laboratorios (Filas)
+    subgraph cluster_labs {
+        label="Laboratorios";
+        style=filled;
+        color=lightblue;
+        lab_AntibioLab [label="AntibioLab" style=filled fillcolor=lightblue];
+        lab_BioFarma [label="BioFarma" style=filled fillcolor=lightblue];
+        lab_CardioMed [label="CardioMed" style=filled fillcolor=lightblue];
+        lab_DiabetPharma [label="DiabetPharma" style=filled fillcolor=lightblue];
+        lab_EndocrinoLab [label="EndocrinoLab" style=filled fillcolor=lightblue];
+        lab_GenericLab [label="GenericLab" style=filled fillcolor=lightblue];
+        lab_LabFarma [label="LabFarma" style=filled fillcolor=lightblue];
+        lab_MediPharma [label="MediPharma" style=filled fillcolor=lightblue];
+        lab_NeuroPharma [label="NeuroPharma" style=filled fillcolor=lightblue];
+        lab_RespiraLab [label="RespiraLab" style=filled fillcolor=lightblue];
+    }
+
+    // Cabeceras de Medicamentos (Columnas)
+    subgraph cluster_meds {
+        label="Medicamentos";
+        style=filled;
+        color=lightgreen;
+        med_Advil [label="Advil" style=filled fillcolor=lightgreen];
+        med_Amoxil [label="Amoxil" style=filled fillcolor=lightgreen];
+        med_Capoten [label="Capoten" style=filled fillcolor=lightgreen];
+        med_Cipro [label="Cipro" style=filled fillcolor=lightgreen];
+        med_Cozaar [label="Cozaar" style=filled fillcolor=lightgreen];
+        med_Euthyrox [label="Euthyrox" style=filled fillcolor=lightgreen];
+        med_Glucophage [label="Glucophage" style=filled fillcolor=lightgreen];
+        med_Humulina_N [label="Humulina N" style=filled fillcolor=lightgreen];
+        med_Humulina_R [label="Humulina R" style=filled fillcolor=lightgreen];
+        med_Klonopin [label="Klonopin" style=filled fillcolor=lightgreen];
+        med_Lipitor [label="Lipitor" style=filled fillcolor=lightgreen];
+        med_Prilosec [label="Prilosec" style=filled fillcolor=lightgreen];
+        med_Proventil [label="Proventil" style=filled fillcolor=lightgreen];
+        med_Tylenol [label="Tylenol" style=filled fillcolor=lightgreen];
+        med_Vasotec [label="Vasotec" style=filled fillcolor=lightgreen];
+        med_Voltaren [label="Voltaren" style=filled fillcolor=lightgreen];
+        med_Zantac [label="Zantac" style=filled fillcolor=lightgreen];
+        med_Zithromax [label="Zithromax" style=filled fillcolor=lightgreen];
+        med_Zocor [label="Zocor" style=filled fillcolor=lightgreen];
+    }
+
+    // Nodos de Valores
+    nodo_0 [label="Q18.50\nCant: 1800\nMED010" shape=circle style=filled fillcolor=yellow];
+    lab_AntibioLab -> nodo_0 [color=blue];
+    med_Cipro -> nodo_0 [color=green];
+    nodo_1 [label="Q22.00\nCant: 1500\nMED011" shape=circle style=filled fillcolor=yellow];
+    lab_AntibioLab -> nodo_1 [color=blue];
+    med_Zithromax -> nodo_1 [color=green];
+    nodo_2 [label="Q3.90\nCant: 6000\nMED005" shape=circle style=filled fillcolor=yellow];
+    lab_BioFarma -> nodo_2 [color=blue];
+    med_Glucophage -> nodo_2 [color=green];
+    nodo_3 [label="Q5.20\nCant: 4500\nMED017" shape=circle style=filled fillcolor=yellow];
+    lab_BioFarma -> nodo_3 [color=blue];
+    med_Vasotec -> nodo_3 [color=green];
+    nodo_4 [label="Q4.10\nCant: 3200\nMED012" shape=circle style=filled fillcolor=yellow];
+    lab_CardioMed -> nodo_4 [color=blue];
+    med_Capoten -> nodo_4 [color=green];
+    nodo_5 [label="Q8.20\nCant: 4000\nMED007" shape=circle style=filled fillcolor=yellow];
+    lab_CardioMed -> nodo_5 [color=blue];
+    med_Cozaar -> nodo_5 [color=green];
+    nodo_6 [label="Q15.80\nCant: 2500\nMED008" shape=circle style=filled fillcolor=yellow];
+    lab_CardioMed -> nodo_6 [color=blue];
+    med_Lipitor -> nodo_6 [color=green];
+    nodo_7 [label="Q125.00\nCant: 800\nMED013" shape=circle style=filled fillcolor=yellow];
+    lab_DiabetPharma -> nodo_7 [color=blue];
+    med_Humulina_N -> nodo_7 [color=green];
+    nodo_8 [label="Q135.00\nCant: 750\nMED014" shape=circle style=filled fillcolor=yellow];
+    lab_DiabetPharma -> nodo_8 [color=blue];
+    med_Humulina_R -> nodo_8 [color=green];
+    nodo_9 [label="Q6.75\nCant: 3500\nMED019" shape=circle style=filled fillcolor=yellow];
+    lab_EndocrinoLab -> nodo_9 [color=blue];
+    med_Euthyrox -> nodo_9 [color=green];
+    nodo_10 [label="Q4.20\nCant: 4500\nMED003" shape=circle style=filled fillcolor=yellow];
+    lab_GenericLab -> nodo_10 [color=blue];
+    med_Advil -> nodo_10 [color=green];
+    nodo_11 [label="Q3.75\nCant: 5500\nMED009" shape=circle style=filled fillcolor=yellow];
+    lab_GenericLab -> nodo_11 [color=blue];
+    med_Voltaren -> nodo_11 [color=green];
+    nodo_12 [label="Q6.30\nCant: 2800\nMED006" shape=circle style=filled fillcolor=yellow];
+    lab_GenericLab -> nodo_12 [color=blue];
+    med_Zantac -> nodo_12 [color=green];
+    nodo_13 [label="Q5.75\nCant: 3500\nMED004" shape=circle style=filled fillcolor=yellow];
+    lab_LabFarma -> nodo_13 [color=blue];
+    med_Prilosec -> nodo_13 [color=green];
+    nodo_14 [label="Q2.50\nCant: 5000\nMED001" shape=circle style=filled fillcolor=yellow];
+    lab_LabFarma -> nodo_14 [color=blue];
+    med_Tylenol -> nodo_14 [color=green];
+    nodo_15 [label="Q12.30\nCant: 3800\nMED016" shape=circle style=filled fillcolor=yellow];
+    lab_LabFarma -> nodo_15 [color=blue];
+    med_Zocor -> nodo_15 [color=green];
+    nodo_16 [label="Q12.50\nCant: 3000\nMED002" shape=circle style=filled fillcolor=yellow];
+    lab_MediPharma -> nodo_16 [color=blue];
+    med_Amoxil -> nodo_16 [color=green];
+    nodo_17 [label="Q8.90\nCant: 2000\nMED018" shape=circle style=filled fillcolor=yellow];
+    lab_NeuroPharma -> nodo_17 [color=blue];
+    med_Klonopin -> nodo_17 [color=green];
+    nodo_18 [label="Q45.50\nCant: 1200\nMED015" shape=circle style=filled fillcolor=yellow];
+    lab_RespiraLab -> nodo_18 [color=blue];
+    med_Proventil -> nodo_18 [color=green];
+
+    // Conexiones en Filas
+    nodo_0 -> nodo_1 [color=red style=dashed];
+    nodo_2 -> nodo_3 [color=red style=dashed];
+    nodo_4 -> nodo_5 [color=red style=dashed];
+    nodo_5 -> nodo_6 [color=red style=dashed];
+    nodo_7 -> nodo_8 [color=red style=dashed];
+    nodo_10 -> nodo_11 [color=red style=dashed];
+    nodo_11 -> nodo_12 [color=red style=dashed];
+    nodo_13 -> nodo_14 [color=red style=dashed];
+    nodo_14 -> nodo_15 [color=red style=dashed];
+
+    // Conexiones en Columnas
+
+    label="Matriz Dispersa - Comparación de Precios";
+    fontsize=16;
+}

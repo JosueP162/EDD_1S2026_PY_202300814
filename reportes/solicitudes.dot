@@ -1,0 +1,5 @@
+digraph ListaCircularDoble {
+    label="No hay solicitudes pendientes";
+    node [shape=circle];
+    empty [label="Cola vacía" style=dashed];
+}
