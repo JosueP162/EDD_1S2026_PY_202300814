@@ -1,0 +1,28 @@
+digraph MedList {
+    graph [bgcolor="white" rankdir=LR fontname="Helvetica"];
+    node  [shape=record style=filled fillcolor="#d5f5e3" color="#27ae60" fontcolor="#1a5c38" fontname="Helvetica" fontsize=9];
+    edge  [color="#52b788" arrowsize=0.7];
+    NULL_HEAD [label="HEAD" shape=plaintext fontcolor="#2c3e50"];
+    "MED_MED-001" [label="{MED-001 | Amoxicilina 500mg | Stock: 8000}"];
+    "NULL_HEAD" -> "MED_MED-001";
+    "MED_MED-002" [label="{MED-002 | Ibuprofeno 400mg | Stock: 12000}"];
+    "MED_MED-001" -> "MED_MED-002";
+    "MED_MED-002" -> "MED_MED-001";
+    "MED_MED-003" [label="{MED-003 | Metformina 850mg | Stock: 6000}"];
+    "MED_MED-002" -> "MED_MED-003";
+    "MED_MED-003" -> "MED_MED-002";
+    "MED_MED-004" [label="{MED-004 | Omeprazol 20mg | Stock: 10000}"];
+    "MED_MED-003" -> "MED_MED-004";
+    "MED_MED-004" -> "MED_MED-003";
+    "MED_MED-005" [label="{MED-005 | Azitromicina 500mg | Stock: 3000}"];
+    "MED_MED-004" -> "MED_MED-005";
+    "MED_MED-005" -> "MED_MED-004";
+    "MED_MED-006" [label="{MED-006 | Paracetamol 500mg | Stock: 15000}"];
+    "MED_MED-005" -> "MED_MED-006";
+    "MED_MED-006" -> "MED_MED-005";
+    "MED_MED-007" [label="{MED-007 | Diclofenaco 75mg Inyectable | Stock: 4000}"];
+    "MED_MED-006" -> "MED_MED-007";
+    "MED_MED-007" -> "MED_MED-006";
+    "NULL_TAIL" [label="TAIL" shape=plaintext fontcolor="#2c3e50"];
+    "MED_MED-007" -> "NULL_TAIL";
+}

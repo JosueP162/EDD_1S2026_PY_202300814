@@ -1,0 +1,22 @@
+digraph BST {
+    graph [bgcolor="white" fontname="Helvetica"];
+    node  [shape=rectangle style="filled,rounded" fillcolor="#fdfefe" color="#2c3e50" fontcolor="#2c3e50" fontname="Helvetica" fontsize=9];
+    edge  [color="#e94560" arrowsize=0.7];
+    "EQU-001" [label="EQU-001\nMonitor de Signos Vitales\nMediTechGT\nStock: 10 (min: 2)" color="#27ae60" penwidth=2];
+    "null_L_EQU-001" [label="NULL" shape=point style=filled fillcolor=gray];
+    "EQU-001" -> "null_L_EQU-001";
+    "EQU-001" -> "EQU-002" [label="R" color="#c0392b"];
+    "EQU-002" [label="EQU-002\nElectrocardiógrafo 12 Derivaciones\nMediTechGT\nStock: 5 (min: 1)"];
+    "null_L_EQU-002" [label="NULL" shape=point style=filled fillcolor=gray];
+    "EQU-002" -> "null_L_EQU-002";
+    "EQU-002" -> "EQU-003" [label="R" color="#c0392b"];
+    "EQU-003" [label="EQU-003\nBomba de Infusión Volumétrica\nBuenaVidaGT\nStock: 20 (min: 5)"];
+    "null_L_EQU-003" [label="NULL" shape=point style=filled fillcolor=gray];
+    "EQU-003" -> "null_L_EQU-003";
+    "EQU-003" -> "EQU-004" [label="R" color="#c0392b"];
+    "EQU-004" [label="EQU-004\nTensiómetro Manual Aneroide\nBuenaVidaGT\nStock: 20 (min: 4)"];
+    "null_L_EQU-004" [label="NULL" shape=point style=filled fillcolor=gray];
+    "EQU-004" -> "null_L_EQU-004";
+    "null_R_EQU-004" [label="NULL" shape=point style=filled fillcolor=gray];
+    "EQU-004" -> "null_R_EQU-004";
+}

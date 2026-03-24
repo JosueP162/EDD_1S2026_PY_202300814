@@ -1,0 +1,99 @@
+{
+  "usuarios": [
+    {
+      "numero_colegio": "COL-10001",
+      "nombre_completo": "Dr. Carlos Méndez Fuentes",
+      "tipo_usuario": "TIPO-01",
+      "departamento": "DEP-MED",
+      "especialidad": "Medicina Interna",
+      "contrasena": "medico2025"
+    },
+    {
+      "numero_colegio": "COL-10002",
+      "nombre_completo": "Dra. María José Salazar",
+      "tipo_usuario": "TIPO-02",
+      "departamento": "DEP-CIR",
+      "especialidad": "Cirugía General",
+      "contrasena": "cirujana2025"
+    },
+    {
+      "numero_colegio": "COL-10003",
+      "nombre_completo": "Enf. Ana Patricia López",
+      "tipo_usuario": "TIPO-03",
+      "departamento": "DEP-MED",
+      "especialidad": "",
+      "contrasena": "enfermera2025"
+    },
+    {
+      "numero_colegio": "COL-10004",
+      "nombre_completo": "Tec. Roberto Ajú Pérez",
+      "tipo_usuario": "TIPO-04",
+      "departamento": "DEP-LAB",
+      "especialidad": "Hematología",
+      "contrasena": "laboratorio2025"
+    },
+    {
+      "numero_colegio": "COL-10005",
+      "nombre_completo": "Enf. Sandra Chávez Ruíz",
+      "tipo_usuario": "TIPO-03",
+      "departamento": "DEP-FAR",
+      "especialidad": "",
+      "contrasena": "farmacia2025"
+    },
+    {
+      "numero_colegio": "COL-10006",
+      "nombre_completo": "Dr. Fernando Castillo",
+      "tipo_usuario": "TIPO-02",
+      "departamento": "DEP-CIR",
+      "especialidad": "Neurocirugía",
+      "contrasena": "neuro2025"
+    },
+    {
+      "numero_colegio": "COL-10007",
+      "nombre_completo": "Lic. Diana Morales",
+      "tipo_usuario": "TIPO-05",
+      "departamento": "DEP-ADM",
+      "especialidad": "Administración Hospitalaria",
+      "contrasena": "admin2025"
+    },
+    {
+      "numero_colegio": "COL-10008",
+      "nombre_completo": "Dr. Luis Hernández Batz",
+      "tipo_usuario": "TIPO-01",
+      "departamento": "DEP-MED",
+      "especialidad": "Pediatría",
+      "contrasena": "pediatria2025"
+    },
+    {
+      "numero_colegio": "COL-10009",
+      "nombre_completo": "Enf. Claudia Simón Ixchop",
+      "tipo_usuario": "TIPO-03",
+      "departamento": "DEP-CIR",
+      "especialidad": "",
+      "contrasena": "quirofano2025"
+    },
+    {
+      "numero_colegio": "COL-10010",
+      "nombre_completo": "Tec. Mario Choc Caal",
+      "tipo_usuario": "TIPO-04",
+      "departamento": "DEP-LAB",
+      "especialidad": "Microbiología",
+      "contrasena": "micro2025"
+    },
+    {
+      "numero_colegio": "COL-09999",
+      "nombre_completo": "INVALIDO sin contrasena",
+      "tipo_usuario": "TIPO-01",
+      "departamento": "DEP-MED",
+      "especialidad": ""
+    },
+    {
+      "numero_colegio": "COL-08888",
+      "nombre_completo": "Tipo Inválido Test",
+      "tipo_usuario": "TIPO-99",
+      "departamento": "DEP-MED",
+      "especialidad": "",
+      "contrasena": "test123"
+    }
+  ]
+}

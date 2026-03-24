@@ -1,0 +1,11 @@
+digraph ProvList {
+    graph [bgcolor="white" rankdir=LR fontname="Helvetica"];
+    node  [shape=record style=filled fillcolor="#e8daef" color="#8e44ad" fontcolor="#4a235a" fontname="Helvetica" fontsize=9];
+    edge  [color="#7209b7" arrowsize=0.6];
+    "PROV_12345678_1" [label="{12345678-1 | FarmaGT Distribuciones | Entregas: 1}"];
+    "PROV_23456789_2" [label="{23456789-2 | MediSupply Central S.A. | Entregas: 1}"];
+    "PROV_12345678_1" -> "PROV_23456789_2" [label="next" color="#c0392b"];
+    "PROV_12345678_1" -> "PROV_23456789_2" [label="prev" color="#2980b9" style=dashed];
+    "PROV_23456789_2" -> "PROV_12345678_1" [label="next" color="#c0392b"];
+    "PROV_23456789_2" -> "PROV_12345678_1" [label="prev" color="#2980b9" style=dashed];
+}

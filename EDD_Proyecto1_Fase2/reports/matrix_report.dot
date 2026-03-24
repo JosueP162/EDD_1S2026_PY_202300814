@@ -1,0 +1,49 @@
+digraph SparseMatrix {
+    graph [bgcolor="white" fontname="Helvetica" rankdir=LR];
+    node  [fontname="Helvetica" fontsize=9 fontcolor="#2c3e50"];
+    edge  [fontsize=8];
+    subgraph cluster_rows {
+        label="Proveedores" fontcolor="#2c3e50" color=none;
+        "ROW_12345678_1" [label="FarmaGT Distribuciones\n(12345678-1)" shape=rectangle style=filled fillcolor="#d6eaf8" color="#2980b9"];
+        "ROW_23456789_2" [label="MediSupply Central S.A.\n(23456789-2)" shape=rectangle style=filled fillcolor="#d6eaf8" color="#2980b9"];
+    }
+    subgraph cluster_cols {
+        label="Fabricantes" fontcolor="#2c3e50" color=none;
+        "COL_BuenaVidaGT" [label="BuenaVidaGT" shape=rectangle style=filled fillcolor="#d5f5e3" color="#27ae60"];
+        "COL_FarmacentroGT" [label="FarmacentroGT" shape=rectangle style=filled fillcolor="#d5f5e3" color="#27ae60"];
+        "COL_GenericLab" [label="GenericLab" shape=rectangle style=filled fillcolor="#d5f5e3" color="#27ae60"];
+        "COL_LabFarma" [label="LabFarma" shape=rectangle style=filled fillcolor="#d5f5e3" color="#27ae60"];
+        "COL_MediSupplyGT" [label="MediSupplyGT" shape=rectangle style=filled fillcolor="#d5f5e3" color="#27ae60"];
+        "COL_MediTechGT" [label="MediTechGT" shape=rectangle style=filled fillcolor="#d5f5e3" color="#27ae60"];
+    }
+    "VAL_12345678_1_LabFarma" [label="20000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_12345678_1" -> "VAL_12345678_1_LabFarma" [color="#e9c46a" arrowsize=0.6];
+    "VAL_12345678_1_LabFarma" -> "COL_LabFarma" [color="#a8dadc" arrowsize=0.6];
+    "VAL_12345678_1_GenericLab" [label="16000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_12345678_1" -> "VAL_12345678_1_GenericLab" [color="#e9c46a" arrowsize=0.6];
+    "VAL_12345678_1_GenericLab" -> "COL_GenericLab" [color="#a8dadc" arrowsize=0.6];
+    "VAL_12345678_1_FarmacentroGT" [label="3000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_12345678_1" -> "VAL_12345678_1_FarmacentroGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_12345678_1_FarmacentroGT" -> "COL_FarmacentroGT" [color="#a8dadc" arrowsize=0.6];
+    "VAL_12345678_1_MediTechGT" [label="15" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_12345678_1" -> "VAL_12345678_1_MediTechGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_12345678_1_MediTechGT" -> "COL_MediTechGT" [color="#a8dadc" arrowsize=0.6];
+    "VAL_12345678_1_BuenaVidaGT" [label="20" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_12345678_1" -> "VAL_12345678_1_BuenaVidaGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_12345678_1_BuenaVidaGT" -> "COL_BuenaVidaGT" [color="#a8dadc" arrowsize=0.6];
+    "VAL_12345678_1_MediSupplyGT" [label="100000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_12345678_1" -> "VAL_12345678_1_MediSupplyGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_12345678_1_MediSupplyGT" -> "COL_MediSupplyGT" [color="#a8dadc" arrowsize=0.6];
+    "VAL_23456789_2_GenericLab" [label="15000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_23456789_2" -> "VAL_23456789_2_GenericLab" [color="#e9c46a" arrowsize=0.6];
+    "VAL_23456789_2_GenericLab" -> "COL_GenericLab" [color="#a8dadc" arrowsize=0.6];
+    "VAL_23456789_2_FarmacentroGT" [label="4000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_23456789_2" -> "VAL_23456789_2_FarmacentroGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_23456789_2_FarmacentroGT" -> "COL_FarmacentroGT" [color="#a8dadc" arrowsize=0.6];
+    "VAL_23456789_2_BuenaVidaGT" [label="20" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_23456789_2" -> "VAL_23456789_2_BuenaVidaGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_23456789_2_BuenaVidaGT" -> "COL_BuenaVidaGT" [color="#a8dadc" arrowsize=0.6];
+    "VAL_23456789_2_MediSupplyGT" [label="25000" shape=circle style=filled fillcolor="#fef9e7" color="#e67e22" fixedsize=true width=0.7];
+    "ROW_23456789_2" -> "VAL_23456789_2_MediSupplyGT" [color="#e9c46a" arrowsize=0.6];
+    "VAL_23456789_2_MediSupplyGT" -> "COL_MediSupplyGT" [color="#a8dadc" arrowsize=0.6];
+}

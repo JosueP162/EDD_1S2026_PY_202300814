@@ -1,0 +1,6 @@
+digraph BTree {
+    graph [bgcolor="white" fontname="Helvetica" rankdir=TB];
+    node  [shape=record style=filled fontcolor="#2c3e50" fontname="Helvetica" fontsize=9];
+    edge  [color="#7f8c8d" arrowsize=0.7];
+    node0 [label="{<k0> SUM-001\nGuantes de Nitrilo Talla M|<k1> SUM-002\nMascarilla Quirúrgica|<k2> SUM-003\nJeringas 10ml con Aguja}" fillcolor="#f9e79f"];
+}

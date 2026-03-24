@@ -1,0 +1,221 @@
+{
+  "proveedor": [
+    {
+      "nit": "NIT-1234567",
+      "nombre": "Distribuidora Médica Nacional S.A.",
+      "telefono": "2222-1111",
+      "direccion": "6a Avenida 12-34, Zona 1, Guatemala",
+      "fecha_entrega": "2025-01-15",
+      "numero_factura": "FAC-001-2025",
+      "entrega": [
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-001",
+          "nombre": "Amoxicilina 500mg",
+          "principio_activo": "Amoxicilina",
+          "fabricante": "Pfizer",
+          "precio_unitario": 12.50,
+          "cantidad": 500,
+          "fecha_vencimiento": "2027-06-30",
+          "nivel_minimo": 50
+        },
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-002",
+          "nombre": "Paracetamol 1g",
+          "principio_activo": "Acetaminofén",
+          "fabricante": "Bayer",
+          "precio_unitario": 5.75,
+          "cantidad": 1000,
+          "fecha_vencimiento": "2027-12-31",
+          "nivel_minimo": 100
+        },
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-003",
+          "nombre": "Ibuprofeno 400mg",
+          "principio_activo": "Ibuprofeno",
+          "fabricante": "Novartis",
+          "precio_unitario": 8.00,
+          "cantidad": 300,
+          "fecha_vencimiento": "2027-09-15",
+          "nivel_minimo": 30
+        },
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-004",
+          "nombre": "Omeprazol 20mg",
+          "principio_activo": "Omeprazol",
+          "fabricante": "AstraZeneca",
+          "precio_unitario": 15.00,
+          "cantidad": 200,
+          "fecha_vencimiento": "2026-11-30",
+          "nivel_minimo": 20
+        },
+        {
+          "tipo": "EQUIPO",
+          "codigo": "EQU-001",
+          "nombre": "Monitor de Signos Vitales",
+          "fabricante": "Philips",
+          "precio_unitario": 45000.00,
+          "cantidad": 10,
+          "fecha_ingreso": "2025-01-10",
+          "nivel_minimo": 2
+        },
+        {
+          "tipo": "SUMINISTRO",
+          "codigo": "SUM-001",
+          "nombre": "Guantes de Látex (caja 100u)",
+          "fabricante": "Medline",
+          "precio_unitario": 85.00,
+          "cantidad": 200,
+          "fecha_vencimiento": "2027-03-31",
+          "nivel_minimo": 20
+        }
+      ]
+    },
+    {
+      "nit": "NIT-7654321",
+      "nombre": "MediEquip Guatemala",
+      "telefono": "3333-2222",
+      "direccion": "Blvd. Liberación 12-56, Zona 9, Guatemala",
+      "fecha_entrega": "2025-02-01",
+      "numero_factura": "FAC-002-2025",
+      "entrega": [
+        {
+          "tipo": "EQUIPO",
+          "codigo": "EQU-002",
+          "nombre": "Desfibrilador Automático",
+          "fabricante": "Medtronic",
+          "precio_unitario": 62000.00,
+          "cantidad": 5,
+          "fecha_ingreso": "2025-02-01",
+          "nivel_minimo": 1
+        },
+        {
+          "tipo": "EQUIPO",
+          "codigo": "EQU-003",
+          "nombre": "Ventilador Mecánico",
+          "fabricante": "Dräger",
+          "precio_unitario": 95000.00,
+          "cantidad": 8,
+          "fecha_ingreso": "2025-01-20",
+          "nivel_minimo": 2
+        },
+        {
+          "tipo": "EQUIPO",
+          "codigo": "EQU-004",
+          "nombre": "Ecógrafo Portátil",
+          "fabricante": "GE Healthcare",
+          "precio_unitario": 38000.00,
+          "cantidad": 3,
+          "fecha_ingreso": "2025-02-05",
+          "nivel_minimo": 1
+        },
+        {
+          "tipo": "EQUIPO",
+          "codigo": "EQU-005",
+          "nombre": "Bomba de Infusión",
+          "fabricante": "Braun",
+          "precio_unitario": 8500.00,
+          "cantidad": 20,
+          "fecha_ingreso": "2025-01-28",
+          "nivel_minimo": 5
+        },
+        {
+          "tipo": "SUMINISTRO",
+          "codigo": "SUM-002",
+          "nombre": "Jeringas 10ml (caja 100u)",
+          "fabricante": "BD",
+          "precio_unitario": 120.00,
+          "cantidad": 500,
+          "fecha_vencimiento": "2028-01-01",
+          "nivel_minimo": 50
+        },
+        {
+          "tipo": "SUMINISTRO",
+          "codigo": "SUM-003",
+          "nombre": "Mascarillas N95 (caja 20u)",
+          "fabricante": "3M",
+          "precio_unitario": 250.00,
+          "cantidad": 150,
+          "fecha_vencimiento": "2027-06-15",
+          "nivel_minimo": 30
+        }
+      ]
+    },
+    {
+      "nit": "NIT-9988776",
+      "nombre": "Farma Express GT",
+      "telefono": "4444-3333",
+      "direccion": "2a Calle 15-78, Zona 10, Guatemala",
+      "fecha_entrega": "2025-03-01",
+      "numero_factura": "FAC-003-2025",
+      "entrega": [
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-005",
+          "nombre": "Metformina 850mg",
+          "principio_activo": "Metformina",
+          "fabricante": "Merck",
+          "precio_unitario": 22.00,
+          "cantidad": 400,
+          "fecha_vencimiento": "2027-04-30",
+          "nivel_minimo": 40
+        },
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-006",
+          "nombre": "Atorvastatina 20mg",
+          "principio_activo": "Atorvastatina",
+          "fabricante": "Pfizer",
+          "precio_unitario": 35.00,
+          "cantidad": 250,
+          "fecha_vencimiento": "2026-10-31",
+          "nivel_minimo": 25
+        },
+        {
+          "tipo": "MEDICAMENTO",
+          "codigo": "MED-007",
+          "nombre": "Losartán 50mg",
+          "principio_activo": "Losartán potásico",
+          "fabricante": "Bayer",
+          "precio_unitario": 18.50,
+          "cantidad": 10,
+          "fecha_vencimiento": "2026-07-15",
+          "nivel_minimo": 30
+        },
+        {
+          "tipo": "SUMINISTRO",
+          "codigo": "SUM-004",
+          "nombre": "Gasas Estériles (paquete 10u)",
+          "fabricante": "Medline",
+          "precio_unitario": 45.00,
+          "cantidad": 300,
+          "fecha_vencimiento": "2028-05-01",
+          "nivel_minimo": 50
+        },
+        {
+          "tipo": "SUMINISTRO",
+          "codigo": "SUM-005",
+          "nombre": "Catéter IV 18G (caja 50u)",
+          "fabricante": "BD",
+          "precio_unitario": 380.00,
+          "cantidad": 80,
+          "fecha_vencimiento": "2028-02-28",
+          "nivel_minimo": 15
+        },
+        {
+          "tipo": "SUMINISTRO",
+          "codigo": "SUM-006",
+          "nombre": "Termómetro Digital",
+          "fabricante": "Braun",
+          "precio_unitario": 95.00,
+          "cantidad": 50,
+          "fecha_vencimiento": "2030-01-01",
+          "nivel_minimo": 10
+        }
+      ]
+    }
+  ]
+}

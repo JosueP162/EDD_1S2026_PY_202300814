@@ -1,0 +1,32 @@
+digraph AVL {
+    graph [bgcolor="white" fontname="Helvetica"];
+    node  [shape=circle style=filled fillcolor="#d6eaf8" color="#2980b9" fontcolor="#1a1a2e" fontname="Helvetica" fontsize=10];
+    edge  [color="#2980b9" arrowsize=0.7];
+    "COL-30002" [label="COL-30002\nLic. Carmen Alejandra Ponce López\nTIPO-03 | DEP-MED"];
+    "COL-30002" -> "COL-20001" [label="L"];
+    "COL-20001" [label="COL-20001\nDr. Alejandro Javier Morales Ríos\nTIPO-02 | DEP-CIR"];
+    "COL-20001" -> "COL-10002" [label="L"];
+    "COL-10002" [label="COL-10002\nDra. Sofía Alejandra Ramírez Cruz\nTIPO-01 | DEP-MED"];
+    "COL-10002" -> "COL-10001" [label="L"];
+    "COL-10001" [label="COL-10001\nDr. Carlos Andrés Méndez Torres\nTIPO-01 | DEP-MED"];
+    "COL-10002" -> "COL-10003" [label="R"];
+    "COL-10003" [label="COL-10003\nDr. Roberto Emilio Castillo Vega\nTIPO-01 | DEP-MED"];
+    "COL-20001" -> "COL-20003" [label="R"];
+    "COL-20003" [label="COL-20003\nDr. Fernando José Alvarado Sánchez\nTIPO-02 | DEP-MED"];
+    "COL-20003" -> "COL-20002" [label="L"];
+    "COL-20002" [label="COL-20002\nDra. Valentina Beatriz Herrera Juárez\nTIPO-02 | DEP-CIR"];
+    "COL-20003" -> "COL-30001" [label="R"];
+    "COL-30001" [label="COL-30001\nLic. María Elena González Ruiz\nTIPO-03 | DEP-FAR"];
+    "COL-30002" -> "COL-40002" [label="R"];
+    "COL-40002" [label="COL-40002\nTec. Sandra Patricia Gómez Xicol\nTIPO-04 | DEP-LAB"];
+    "COL-40002" -> "COL-30004" [label="L"];
+    "COL-30004" [label="COL-30004\nLic. Jorge Luis Monroy Castro\nTIPO-03 | DEP-FAR"];
+    "COL-30004" -> "COL-30003" [label="L"];
+    "COL-30003" [label="COL-30003\nLic. Rosa Miriam Ajú Pérez\nTIPO-03 | DEP-CIR"];
+    "COL-30004" -> "COL-40001" [label="R"];
+    "COL-40001" [label="COL-40001\nTec. Luis Fernando Morales Salazar\nTIPO-04 | DEP-LAB"];
+    "COL-40002" -> "COL-50001" [label="R"];
+    "COL-50001" [label="COL-50001\nLic. Pedro Antonio Herrera Caal\nTIPO-05 | DEP-ADM"];
+    "COL-50001" -> "COL-50002" [label="R"];
+    "COL-50002" [label="COL-50002\nLic. Gabriela Fernanda Castillo Ajú\nTIPO-05 | DEP-ADM"];
+}
