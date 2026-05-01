@@ -1,0 +1,52 @@
+[
+  {
+    "solicitante": "COL-10245",
+    "receptor": "COL-10389",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-10245",
+    "receptor": "COL-20134",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-10389",
+    "receptor": "COL-40123",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-20134",
+    "receptor": "COL-20567",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-20134",
+    "receptor": "COL-50111",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-30789",
+    "receptor": "COL-10245",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-30412",
+    "receptor": "COL-40456",
+    "estado": "ACTIVA"
+  },
+  {
+    "solicitante": "COL-20134",
+    "receptor": "COL-10245",
+    "estado": "PENDIENTE"
+  },
+  {
+    "solicitante": "COL-30412",
+    "receptor": "COL-20567",
+    "estado": "RECHAZADA"
+  },
+  {
+    "solicitante": "COL-50111",
+    "receptor": "COL-10389",
+    "estado": "PENDIENTE"
+  }
+]

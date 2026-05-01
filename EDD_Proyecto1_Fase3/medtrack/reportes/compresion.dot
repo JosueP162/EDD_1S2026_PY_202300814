@@ -1,0 +1,7 @@
+digraph LZW {
+  rankdir=TB;
+  node[shape=box,style=filled,fontname="Helvetica"];
+  folder [label="chats/",fillcolor="#F39C12",fontcolor=white,shape=folder];
+  COL_10245_lzw [label="COL-10245.lzw\nTamaño: 358B",fillcolor="#3498DB",fontcolor=white];
+  folder -> COL_10245_lzw;
+}

@@ -1,0 +1,32 @@
+digraph Hash {
+  rankdir=LR;
+  node[shape=record,style=filled];
+  bucket_0 [label="{Bucket 0|TIPO-01}",fillcolor="#3498DB",fontcolor=white,shape=box];
+  u_0_0 [label="{COL-10245|Ana Ramirez|DEP-MED}",fillcolor="#ecf0f1"];
+  bucket_0 -> u_0_0 [color="#3498DB"];
+  u_0_1 [label="{COL-30789|Miguel Castillo|DEP-MED}",fillcolor="#ecf0f1"];
+  u_0_0 -> u_0_1 [color="#3498DB"];
+  null_0 [label="NULL",shape=plaintext];
+  u_0_1 -> null_0 [style=dashed];
+  bucket_1 [label="{Bucket 1|TIPO-02}",fillcolor="#2ECC71",fontcolor=white,shape=box];
+  u_1_0 [label="{COL-10389|Carlos Lopez|DEP-CIR}",fillcolor="#ecf0f1"];
+  bucket_1 -> u_1_0 [color="#2ECC71"];
+  u_1_1 [label="{COL-40123|Sofia Martinez|DEP-CIR}",fillcolor="#ecf0f1"];
+  u_1_0 -> u_1_1 [color="#2ECC71"];
+  null_1 [label="NULL",shape=plaintext];
+  u_1_1 -> null_1 [style=dashed];
+  bucket_2 [label="{Bucket 2|TIPO-03}",fillcolor="#9B59B6",fontcolor=white,shape=box];
+  u_2_0 [label="{COL-20134|Maria Gonzalez|DEP-FAR}",fillcolor="#ecf0f1"];
+  bucket_2 -> u_2_0 [color="#9B59B6"];
+  u_2_1 [label="{COL-20567|Pedro Hernandez|DEP-MED}",fillcolor="#ecf0f1"];
+  u_2_0 -> u_2_1 [color="#9B59B6"];
+  null_2 [label="NULL",shape=plaintext];
+  u_2_1 -> null_2 [style=dashed];
+  bucket_3 [label="{Bucket 3|TIPO-04}",fillcolor="#F39C12",fontcolor=white,shape=box];
+  u_3_0 [label="{COL-30412|Laura Torres|DEP-LAB}",fillcolor="#ecf0f1"];
+  bucket_3 -> u_3_0 [color="#F39C12"];
+  u_3_1 [label="{COL-40456|Diego Perez|DEP-LAB}",fillcolor="#ecf0f1"];
+  u_3_0 -> u_3_1 [color="#F39C12"];
+  null_3 [label="NULL",shape=plaintext];
+  u_3_1 -> null_3 [style=dashed];
+}

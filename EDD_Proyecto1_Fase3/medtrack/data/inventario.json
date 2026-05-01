@@ -1,0 +1,113 @@
+{
+  "medicamentos": [
+    {
+      "codigo": "MED-001",
+      "nombre": "Paracetamol 500mg",
+      "cantidad": 500,
+      "unidad": "tabletas",
+      "precio": 0.50
+    },
+    {
+      "codigo": "MED-002",
+      "nombre": "Amoxicilina 250mg",
+      "cantidad": 200,
+      "unidad": "cápsulas",
+      "precio": 1.20
+    },
+    {
+      "codigo": "MED-003",
+      "nombre": "Ibuprofeno 400mg",
+      "cantidad": 300,
+      "unidad": "tabletas",
+      "precio": 0.80
+    },
+    {
+      "codigo": "MED-004",
+      "nombre": "Omeprazol 20mg",
+      "cantidad": 150,
+      "unidad": "cápsulas",
+      "precio": 1.50
+    },
+    {
+      "codigo": "MED-005",
+      "nombre": "Metformina 850mg",
+      "cantidad": 250,
+      "unidad": "tabletas",
+      "precio": 0.70
+    }
+  ],
+  "equipos": [
+    {
+      "codigo": "EQU-001",
+      "nombre": "Estetoscopio Littmann",
+      "cantidad": 20,
+      "unidad": "unidades",
+      "precio": 150.00
+    },
+    {
+      "codigo": "EQU-002",
+      "nombre": "Tensiómetro Digital",
+      "cantidad": 15,
+      "unidad": "unidades",
+      "precio": 80.00
+    },
+    {
+      "codigo": "EQU-003",
+      "nombre": "Oxímetro de Pulso",
+      "cantidad": 30,
+      "unidad": "unidades",
+      "precio": 45.00
+    },
+    {
+      "codigo": "EQU-004",
+      "nombre": "Bisturí Quirúrgico",
+      "cantidad": 100,
+      "unidad": "unidades",
+      "precio": 5.00
+    },
+    {
+      "codigo": "EQU-005",
+      "nombre": "Centrifugadora de Laboratorio",
+      "cantidad": 3,
+      "unidad": "unidades",
+      "precio": 2500.00
+    }
+  ],
+  "suministros": [
+    {
+      "codigo": "SUM-001",
+      "nombre": "Guantes de Látex M",
+      "cantidad": 1000,
+      "unidad": "pares",
+      "precio": 0.30
+    },
+    {
+      "codigo": "SUM-002",
+      "nombre": "Mascarilla Quirúrgica",
+      "cantidad": 800,
+      "unidad": "unidades",
+      "precio": 0.25
+    },
+    {
+      "codigo": "SUM-003",
+      "nombre": "Jeringa 5ml",
+      "cantidad": 500,
+      "unidad": "unidades",
+      "precio": 0.40
+    },
+    {
+      "codigo": "SUM-004",
+      "nombre": "Gasa Estéril 10x10",
+      "cantidad": 600,
+      "unidad": "paquetes",
+      "precio": 1.00
+    },
+    {
+      "codigo": "SUM-005",
+      "nombre": "Vendas Elásticas",
+      "cantidad": 200,
+      "unidad": "rollos",
+      "precio": 2.50
+    }
+  ]
+}

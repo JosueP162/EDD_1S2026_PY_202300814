@@ -1,0 +1,11 @@
+digraph Adyacencia {
+  rankdir=LR;
+  node[shape=record,style=filled];
+  "COL-10245" [label="{COL-10245\nAna Ramirez|{<COL-10389> COL-10389|<COL-20134> COL-20134}}",fillcolor="#3498DB",fontcolor=white];
+  "COL-10389" [label="{COL-10389\nCarlos Lopez|{<COL-10245> COL-10245}}",fillcolor="#2ECC71",fontcolor=white];
+  "COL-20134" [label="{COL-20134\nMaria Gonzalez|{<COL-10245> COL-10245}}",fillcolor="#9B59B6",fontcolor=white];
+  "COL-10245":"COL-10389" -> "COL-10389";
+  "COL-10245":"COL-20134" -> "COL-20134";
+  "COL-10389":"COL-10245" -> "COL-10245";
+  "COL-20134":"COL-10245" -> "COL-10245";
+}

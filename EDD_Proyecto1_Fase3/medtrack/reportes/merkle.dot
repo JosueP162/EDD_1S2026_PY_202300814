@@ -1,0 +1,17 @@
+digraph Merkle {
+  rankdir=TB;
+  node[shape=box,style=filled,fontname="Courier",fontsize=8];
+  root [label="ROOT\nd1c16c93f845e51e...",fillcolor="#E74C3C",fontcolor=white];
+  l1_0 [label="L1_0\n2faa102905ad618f...",fillcolor="#E67E22",fontcolor=white];
+  root -> l1_0;
+  l1_1 [label="L1_1\n2f4b834e527b28e4...",fillcolor="#E67E22",fontcolor=white];
+  root -> l1_1;
+  leaf_0 [label="LEAF_0\n280420fac12df51e...",fillcolor="#3498DB",fontcolor=white];
+  l1_0 -> leaf_0;
+  leaf_1 [label="LEAF_1\n9b1e9e41c153fda4...",fillcolor="#3498DB",fontcolor=white];
+  l1_0 -> leaf_1;
+  leaf_2 [label="LEAF_2\na3197b59c090bc86...",fillcolor="#3498DB",fontcolor=white];
+  l1_1 -> leaf_2;
+  leaf_3 [label="LEAF_3\n3dd21ea49cdf8108...",fillcolor="#3498DB",fontcolor=white];
+  l1_1 -> leaf_3;
+}
